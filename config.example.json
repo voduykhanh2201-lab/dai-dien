@@ -1,0 +1,81 @@
+{
+  "auto": [
+    "youtube",
+    "instagram",
+    "threads",
+    "x"
+  ],
+  "batches": [
+    [
+      "youtube"
+    ],
+    [
+      "instagram",
+      "threads"
+    ],
+    [
+      "x"
+    ],
+    [
+      "tiktok"
+    ],
+    [
+      "facebook"
+    ]
+  ],
+  "bridge": "http://127.0.0.1:8765",
+  "chromePort": 9333,
+  "chromeProfile": "~/publish-hub/chrome-profile",
+  "disabled": [
+    "bilibili",
+    "douyin",
+    "xhs",
+    "channels",
+    "zsz"
+  ],
+  "driver": "direct",
+  "feishuWebhook": "",
+  "keepAlive": [],
+  "keepAliveMinutes": 60,
+  "learnLinks": true,
+  "manual": [
+    "tiktok",
+    "facebook"
+  ],
+  "name": "Maitian VN",
+  "nasUrl": "",
+  "plugin": "store",
+  "rootPath": "~/Videos/xuat-ban",
+  "sampleHours": 6,
+  "site": {
+    "adminPath": "/admin",
+    "base": "https://your-site.example.com",
+    "coursePath": "/series/{seriesId}?courseId={id}",
+    "coursesApi": "/api/courses?admin=1",
+    "dashboardApi": "/api/admin/dashboard",
+    "enabled": true,
+    "logo": "",
+    "name": "Website"
+  },
+  "telegram": {
+    "botToken": "123456:ABC...",
+    "chatId": "-100xxxxxxxxxx"
+  },
+  "tunnel": {
+    "hostname": "",
+    "name": "maitian"
+  },
+  "web": {
+    "access": {
+      "aud": "",
+      "team": ""
+    },
+    "avatar": "",
+    "key": "THAY-BANG-CHUOI-NGAU-NHIEN",
+    "login": "",
+    "owner": "Tên của bạn",
+    "port": 8787,
+    "widgetToken": "THAY-BANG-CHUOI-NGAU-NHIEN-KHAC"
+  },
+  "xHandle": "ten-x-cua-ban-khong-co-dau-@"
+}
