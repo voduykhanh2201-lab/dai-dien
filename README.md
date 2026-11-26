@@ -1,95 +1,100 @@
-<p align="center"><img src="docs/readme/banner.png" alt="麦田 · 给多平台博主的开源工作台" /></p>
+<p align="center"><img src="docs/readme/banner.png" alt="Maitian · Workbench mã nguồn mở cho creator đa nền tảng" /></p>
 
 <p align="center">
-  <a href="https://maitian.mdldm.club/?utm_source=github&utm_medium=readme&utm_campaign=maitian-readme"><img src="https://img.shields.io/badge/官网-maitian.mdldm.club-7B5CFF" alt="官网" /></a>
+  <a href="https://maitian.mdldm.club/?utm_source=github&utm_medium=readme&utm_campaign=maitian-readme"><img src="https://img.shields.io/badge/官网-maitian.mdldm.club-7B5CFF" alt="Trang chủ" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ea44f" alt="MIT" /></a>
   <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-1c1a16?logo=apple" alt="macOS | Windows" />
   <img src="https://img.shields.io/badge/Node.js-%E2%89%A5%2022.5-5FA04E?logo=nodedotjs&logoColor=white" alt="Node 22.5+" />
-  <a href="https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj"><img src="https://img.shields.io/badge/Chrome-麦田发布助手-F2B21B?logo=googlechrome&logoColor=white" alt="麦田发布助手" /></a>
+  <a href="https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj"><img src="https://img.shields.io/badge/Chrome-麦田发布助手-F2B21B?logo=googlechrome&logoColor=white" alt="Trợ lý đăng bài Maitian" /></a>
   <a href="https://github.com/CzzzzzzJ/mdldm-maitian/stargazers"><img src="https://img.shields.io/github/stars/CzzzzzzJ/mdldm-maitian?style=social" alt="Stars" /></a>
 </p>
 
 <p align="center">
-  <a href="#一行装好">一行装好</a> ·
-  <a href="#看它跑一遍">看它跑一遍</a> ·
-  <a href="#怎么配合">怎么配合</a> ·
-  <a href="#各平台的坑实战总结">各平台的坑</a> ·
-  <a href="docs/faq.md">常见问题</a> ·
-  <a href="SHOWCASE.md">用户案例</a> ·
-  <a href="CONTRIBUTING.md">参与贡献</a> ·
-  <a href="#作者">作者</a>
+  <a href="#cài-trong-một-dòng">Cài trong một dòng</a> ·
+  <a href="#xem-nó-chạy-một-lần">Xem nó chạy một lần</a> ·
+  <a href="#cách-phối-hợp">Cách phối hợp</a> ·
+  <a href="#các-lỗi-hay-gặp-theo-nền-tảng-tổng-kết-thực-chiến">Các lỗi hay gặp theo nền tảng</a> ·
+  <a href="docs/faq.md">Câu hỏi thường gặp</a> ·
+  <a href="SHOWCASE.md">Case người dùng</a> ·
+  <a href="CONTRIBUTING.md">Đóng góp</a> ·
+  <a href="#tác-giả">Tác giả</a>
 </p>
 
-> **一句话**：麦田是 Agent 驱动的自媒体发布工作台——你对 AI 说一句「整理发布」，一期视频填好七个平台，数据每天自己回来。
-> **一行装好**：`bash -c "$(curl -fsSL https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh)"`（Windows 见[下文](#一行装好)）· 用麦田做出了东西？[来晒案例](SHOWCASE.md)
+> **Ghi chú bản Việt Nam (Maitian VN):** Đây là bản thích ứng cho creator Việt Nam từ repo gốc của CzzzzzzJ/mdldm.
+> Nền tảng chính là YouTube / Instagram / Threads / X / TikTok / Facebook; các nền tảng Trung Quốc (Bilibili / Douyin / Xiaohongshu / Channels) đã tắt trong config mặc định.
+> Thông báo dùng Telegram thay cho Feishu; TikTok / Facebook chỉ điền form, bạn tự bấm đăng. Múi giờ +07:00.
+> Repo gốc: https://github.com/CzzzzzzJ/mdldm-maitian · Repo VN hiện tại: https://github.com/voduykhanh2201-lab/dai-dien
 
-一个人做内容，要发六七个平台，每个平台的文案、封面、发布形式都不一样；发完还想知道哪期起来了、哪个平台涨粉、哪个平台真的带来了付费。麦田就是我自己每天在用的那套工作台：
+> **Nói một câu**: Maitian là workbench đăng bài tự làm (self-media) chạy bằng Agent — bạn chỉ cần nói với AI một câu "dọn rồi đăng đi", một tập video sẽ được điền sẵn lên bảy nền tảng, dữ liệu tự quay về mỗi ngày.
+> **Cài trong một dòng**: `bash -c "$(curl -fsSL https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh)"` (Windows xem [phần dưới](#cài-trong-một-dòng)) · Làm được thứ gì đó bằng Maitian? [Khoe case của bạn](SHOWCASE.md)
 
-1. **发得出去**：一期视频分批填好 B站、抖音、小红书、视频号、YouTube、X、Instagram，提前排进「分发计划」，到点发布、自动取链接。
-2. **看得清楚**：每期在每个平台的播放、互动，各平台粉丝，每天自动采、长期留存；手机上看大屏，飞书群推卡片。
-3. **算得出钱**：接上你自己的站点，看哪一期、哪个平台带来了注册和收入。
+Một người làm nội dung, phải đăng lên sáu bảy nền tảng, mỗi nền tảng lại khác nhau về caption, ảnh bìa, hình thức đăng; đăng xong còn muốn biết tập nào lên, nền tảng nào tăng follow, nền tảng nào thật sự mang lại khách trả tiền. Maitian chính là bộ workbench tôi dùng mỗi ngày:
 
-> 跑在一台常开的 Mac 或 Windows 电脑上，用你自己登录好的浏览器操作各平台，**不存任何平台密码**。国内四家只填写不发布，最后一下由你自己点。
+1. **Đăng được**: Một tập video được điền theo từng đợt lên Bilibili, Douyin, Xiaohongshu, Video Channels (bản VN đã tắt trong config mặc định), YouTube, X, Instagram, xếp trước vào "Kế hoạch phân phối", tới giờ thì đăng, tự lấy link.
+2. **Nhìn rõ**: Lượt xem, tương tác của mỗi tập trên từng nền tảng, số follower từng nền tảng, tự thu thập mỗi ngày, lưu lâu dài; xem dashboard lớn trên điện thoại, nhóm Feishu đẩy thẻ (bản VN dùng Telegram thay Feishu).
+3. **Tính được tiền**: Nối với website của chính bạn, xem tập nào, nền tảng nào mang lại đăng ký và doanh thu.
 
-## 看它跑一遍
+> Chạy trên một máy Mac hoặc Windows luôn bật, dùng trình duyệt bạn đã tự đăng nhập để thao tác trên từng nền tảng, **không lưu bất kỳ mật khẩu nền tảng nào**. Bốn nền tảng Trung Quốc chỉ điền, không đăng — cú bấm cuối cùng do bạn tự bấm.
 
-<p align="center"><img src="https://github.com/CzzzzzzJ/mdldm-maitian/releases/download/media/maitian-publish.gif" alt="一期视频的发布流程：Agent 写文案 → 进分发计划 → 插件分批填写各平台 → 国内平台你来点发布 → 到点回填链接" /></p>
-<p align="center"><sub>一期视频从写文案到上线（47 秒，各平台发布页为示意，数据是作者第 4 期的真实文案和封面）· <a href="https://github.com/CzzzzzzJ/mdldm-maitian/releases/download/media/maitian-publish.mp4">高清 MP4</a></sub></p>
+## Xem nó chạy một lần
 
-<p align="center"><img src="docs/screenshots/board.jpg" alt="麦田大屏：最新一期轮播、粉丝、数据分析、各平台卡片（演示数据）" /></p>
-<p align="center"><sub>大屏（演示数据，<code>node src/demo.mjs</code> 就能看到）</sub></p>
+<p align="center"><img src="https://github.com/CzzzzzzJ/mdldm-maitian/releases/download/media/maitian-publish.gif" alt="Quy trình đăng một tập video: Agent viết caption → vào Kế hoạch phân phối → plugin điền theo từng đợt lên các nền tảng → nền tảng Trung Quốc bạn tự bấm đăng → tới giờ tự điền link" /></p>
+<p align="center"><sub>Một tập video từ viết caption tới lên sóng (47 giây, trang đăng của các nền tảng chỉ mang tính minh họa, dữ liệu là caption và ảnh bìa thật từ tập 4 của tác giả) · <a href="https://github.com/CzzzzzzJ/mdldm-maitian/releases/download/media/maitian-publish.mp4">MP4 chất lượng cao</a></sub></p>
 
-| 日历：分发计划 | 单期复盘：同龄对比 | 每期转化漏斗 |
+<p align="center"><img src="docs/screenshots/board.jpg" alt="Dashboard lớn của Maitian: tập mới nhất chạy luân phiên, follower, phân tích dữ liệu, thẻ từng nền tảng (dữ liệu demo)" /></p>
+<p align="center"><sub>Dashboard lớn (dữ liệu demo, <code>node src/demo.mjs</code> là xem được)</sub></p>
+
+| Lịch: Kế hoạch phân phối | Tổng kết tập đơn: so sánh cùng tuổi | Phễu chuyển đổi từng tập |
 |---|---|---|
-| <img src="docs/screenshots/calendar.jpg" alt="日历" /> | <img src="docs/screenshots/episode.jpg" alt="单期复盘" /> | <img src="docs/screenshots/convert.jpg" alt="转化漏斗" /> |
+| <img src="docs/screenshots/calendar.jpg" alt="Lịch" /> | <img src="docs/screenshots/episode.jpg" alt="Tổng kết một tập" /> | <img src="docs/screenshots/convert.jpg" alt="Phễu chuyển đổi" /> |
 
-## 怎么配合
+## Cách phối hợp
 
-<p align="center"><img src="docs/readme/flow.png" alt="发布 skill → 麦田发布助手 → 麦田" /></p>
+<p align="center"><img src="docs/readme/flow.png" alt="Skill đăng bài → Trợ lý đăng bài Maitian → Maitian" /></p>
 
-| 部分 | 做什么 | 在哪 |
+| Phần | Làm gì | Ở đâu |
 |---|---|---|
-| 发布 skill | 让 AI 助手（Claude Code / Codex）看片、写各平台文案、生成发布工程并校验 | 本仓库 [`skills/maitian-publish`](skills/maitian-publish/SKILL.md) |
-| 麦田发布助手 | Chrome 插件，各平台适配器：打开上传页、传视频和封面、填文案、设定时 | [Chrome 应用商店](https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj)（装进麦田的专用 Chrome，自动更新） |
-| 麦田（本仓库） | 分发计划、调度、防重、等你点发布、取链接、采数据、网页大屏、飞书通知 | 本仓库 |
+| Skill đăng bài | Để trợ lý AI (Claude Code / Codex) xem video, viết caption cho từng nền tảng, tạo project đăng bài và kiểm tra | Repo này [`skills/maitian-publish`](skills/maitian-publish/SKILL.md) |
+| Trợ lý đăng bài Maitian | Plugin Chrome, adapter cho từng nền tảng: mở trang đăng, tải video và ảnh bìa, điền caption, đặt lịch | [Chrome Web Store](https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj) (cài vào Chrome chuyên dụng của Maitian, tự cập nhật) |
+| Maitian (repo này) | Kế hoạch phân phối, lập lịch, chống trùng, chờ bạn bấm đăng, lấy link, thu thập dữ liệu, dashboard web, thông báo Feishu (bản VN: Telegram) | Repo này |
 
-链路：成片 → skill 写「发布素材.md」→ 生成 `publish.json` → `hub plan` 进分发计划 → `hub run` 分批填写 → 国内平台你点发布 → 到点取链接 → 每天采数据 → 大屏和飞书卡片。
+Chuỗi liên kết: Video hoàn chỉnh → skill viết `发布素材.md` (Tài liệu đăng bài) → tạo `publish.json` → `hub plan` đưa vào Kế hoạch phân phối → `hub run` điền theo từng đợt → nền tảng Trung Quốc bạn tự bấm đăng → tới giờ lấy link → thu thập dữ liệu mỗi ngày → dashboard lớn và thẻ Feishu (bản VN: Telegram).
 
-## 安装
+## Cài đặt
 
-三种方式，按自己习惯挑一种。
+Ba cách, chọn một theo thói quen của bạn.
 
-### Agent 自动安装
+### Agent tự động cài đặt
 
-不动手也能装：把下面这段话复制给你的 AI 助手（Claude Code / Codex 等）。它会读专门的[安装指引](agent-install.md)，自行装好麦田本体，并把发布 skill 装进**它自己**的 skill 目录——各 Agent 的 skill 目录不同，所以让 Agent 按指引自行安装，不依赖一行安装脚本里写死的 Claude 路径：
+Không cần động tay cũng cài được: copy đoạn dưới đây đưa cho trợ lý AI của bạn (Claude Code / Codex, v.v.). Nó sẽ đọc [hướng dẫn cài đặt](agent-install.md) chuyên dụng, tự cài Maitian và cài skill đăng bài vào thư mục skill của **chính nó** — thư mục skill của mỗi Agent khác nhau, nên để Agent tự cài theo hướng dẫn, không dựa vào đường dẫn Claude viết cứng trong script cài một dòng:
 
 ```text
 请帮我接入麦田的发布能力：阅读 https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/agent-install.md 并严格按其中的步骤完成安装与授权。
 ```
 
-### 一行装好
+### Cài trong một dòng
 
 ```bash
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh)"
 ```
 
-下载麦田和发布助手到 `~/maitian/`、接上发布 skill、打开安装向导；向导问完几个问题，生成配置、装好开机自启、打开各平台登录页。需要 macOS、Node.js ≥ 22.5、Google Chrome。
+Tải Maitian và Trợ lý đăng bài về `~/maitian/`, nối skill đăng bài, mở trình hướng dẫn cài đặt; hướng dẫn hỏi xong vài câu hỏi thì tạo config, cài tự khởi động cùng hệ thống, mở trang đăng nhập từng nền tảng. Cần macOS, Node.js ≥ 22.5, Google Chrome.
 
-Windows（社区贡献，感谢 [ajin558](https://github.com/ajin558)；开机自启暂未适配）：
+Windows (đóng góp cộng đồng, cảm ơn [ajin558](https://github.com/ajin558); tự khởi động cùng hệ thống chưa hỗ trợ):
 
 ```powershell
 powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install-windows.ps1 | iex"
 ```
 
-同样下载到 `%USERPROFILE%\maitian\`、接上发布 skill、打开安装向导，安装目录里另有 4 个双击启动器（演示 / 登录 / 体检 / 启动）。需要 Windows 10/11、Node.js ≥ 22.5、Google Chrome；缺 Git / Node 时脚本会用 winget 自动补装。开机自启暂未适配（向导里的 launchd 步骤会自动跳过），可用任务计划程序指向安装目录的 `4-start.bat` 代替。
+Tương tự tải về `%USERPROFILE%\maitian\`, nối skill đăng bài, mở trình hướng dẫn cài đặt, trong thư mục cài đặt còn có 4 launcher bấm đúp để chạy (demo / đăng nhập / kiểm tra / khởi động). Cần Windows 10/11, Node.js ≥ 22.5, Google Chrome; thiếu Git / Node thì script sẽ dùng winget tự cài thêm. Tự khởi động cùng hệ thống chưa hỗ trợ (bước launchd trong hướng dẫn sẽ tự bỏ qua), có thể dùng Task Scheduler trỏ tới `4-start.bat` trong thư mục cài đặt để thay thế.
 
-<p align="center"><img src="https://github.com/CzzzzzzJ/mdldm-maitian/releases/download/media/maitian-install.gif" width="720" alt="一行安装演示" /></p>
+<p align="center"><img src="https://github.com/CzzzzzzJ/mdldm-maitian/releases/download/media/maitian-install.gif" width="720" alt="Demo cài đặt trong một dòng" /></p>
 
-### 手动安装
+### Cài thủ công
 
-或者手动：
+Hoặc cài thủ công:
 
-需要：macOS、Node.js ≥ 22.5（用到内置 `node:sqlite`）、Google Chrome；可选 NAS（放成片）、飞书群机器人、cloudflared。
+Cần: macOS, Node.js ≥ 22.5 (dùng `node:sqlite` tích hợp sẵn), Google Chrome; tùy chọn NAS (để video hoàn chỉnh), bot nhóm Feishu (bản VN: Telegram), cloudflared.
 
 ```bash
 git clone https://github.com/CzzzzzzJ/mdldm-maitian.git && cd mdldm-maitian
@@ -98,43 +103,43 @@ node src/init.mjs                       # 安装向导：检查环境、生成 c
 node src/hub.mjs doctor                 # 登录完检查各平台登录态和上传页（不上传、不填写）
 ```
 
-打开向导最后给出的地址（`http://localhost:8787/?key=<web.key>`），之后浏览器会记住口令。手动安装也可以：`cp config.example.json config.json` 填好后跑 `scripts/install-launchd.sh`。
+Mở địa chỉ mà hướng dẫn đưa ra ở cuối (`http://localhost:8787/?key=<web.key>`), sau đó trình duyệt sẽ nhớ khẩu lệnh. Cài thủ công cũng có thể: `cp config.example.json config.json` điền xong rồi chạy `scripts/install-launchd.sh`.
 
-### 三级上手
+### Ba cấp độ làm quen
 
-| 级别 | 你能得到 | 要装的 | 大概时间 |
+| Cấp độ | Bạn nhận được gì | Cần cài gì | Mất khoảng bao lâu |
 |---|---|---|---|
-| L1 只看数据 | 各平台粉丝、已发作品的播放互动、大屏、飞书日报 | 麦田；专用 Chrome 里登录各平台；已发的期用 `hub adopt` 登记 | 30 分钟 |
-| L2 分发 | 一期一次填好七个平台，定时，自动取链接 | + [麦田发布助手](https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj)（应用商店装进专用 Chrome）；+ 发布 skill（或手写 `publish.json`） | 再 1 小时 |
-| L3 转化 | 每期带来的注册和收入 | + 你自己的站点按 `src/site.mjs` 的接口接入 | 看站点 |
+| L1 Chỉ xem dữ liệu | Follower từng nền tảng, lượt xem/tương tác của các tập đã đăng, dashboard lớn, báo cáo ngày qua Feishu (bản VN: Telegram) | Maitian; đăng nhập từng nền tảng trong Chrome chuyên dụng; các tập đã đăng dùng `hub adopt` để đăng ký | 30 phút |
+| L2 Phân phối | Một tập điền một lần lên bảy nền tảng, đặt lịch, tự lấy link | + [Trợ lý đăng bài Maitian](https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj) (cài từ cửa hàng ứng dụng vào Chrome chuyên dụng); + skill đăng bài (hoặc tự viết `publish.json`) | Thêm 1 giờ |
+| L3 Chuyển đổi | Lượt đăng ký và doanh thu mà mỗi tập mang lại | + Website của chính bạn nối theo giao diện của `src/site.mjs` | Tùy website |
 
-## 它做什么
+## Nó làm gì
 
-- **播种（发布）**：读 NAS 上的一期发布工程（成片、封面、各平台文案、定时），按批次在专用 Chrome 里填好各平台上传页。
-  - X、YouTube、Instagram、自有站点：回读文案和定时一致后自动提交，只点一次。
-  - B站、抖音、小红书、视频号：**填好就停**，等你自己点「发布 / 定时发布」，守护进程每 20 分钟提醒。
-  - 防重：库里已经到位的平台不再跑；X 定时列表、YouTube Studio、Instagram 主页、站点后台已有同名的不再传。
-- **长势（流量和粉丝）**：每天上午采一次各期在各平台的播放和互动、各平台粉丝数；新一期头三天每 6 小时采一次。「账号作品」能单独查看 B站、抖音、小红书现有作品，不用登记发布工程。点「采集账号流量」或运行 `node src/hub.mjs metrics-accounts`；直连模式会自动启动专用 Chrome，首次需先登录。可在 `config.json` 中设置 `"accountTrafficAuto": true`，随每天的流量日报采集。失败时保留上次成功数据。
-  - B站副号可在 `bilibiliAccounts` 配置（例如 `[{ "id": "second", "name": "副号" }]`）。副号需要 `direct` 模式并使用独立的调试端口和 Chrome 登录目录（默认按 ID 分配，亦可显式设置 `chromePort`、`chromeProfile`）。可填 `uid` 防止登错号；首次成功采集后也会校验历史归属。副号不参与发布。
-- **收成（转化，可选）**：接上自有站点后，看注册、会员、订单、收入从哪个渠道、哪一期来。
-- **日历**：上周到未来两周，已发布、已定时、等你点、计划中的期一眼看清。
-- **粮仓（档案）**：每期的封面、文案快照、各平台链接、过程日志。
-- **复盘（数据分析）**：每期发布后第 1/3/7 天自动出复盘卡片：各平台占比、互动率、和上一期同龄对比（第 N 天对第 N 天）、期间涨粉、带来的注册；每周一出周报。网页单期页有同一份复盘表，转化页有每期转化漏斗（播放 → 注册 → 会员 → 收入）。
-- **飞书通知**：开跑、每个平台到位、异常、等你点发布、定时被平台改掉、每日日报、复盘和周报，都是带颜色的卡片。webhook 和「飞书验证码登录」开关可以在网页「系统 → 集成」里编辑、测试，保存即生效。
-- **平台管理**：网页「系统 → 平台」列出每个平台的登录状态（体检结果），掉线了点「去登录」只打开这一家的后台，在跑麦田的那台 Mac 上用专用 Chrome 扫码；「全部检查」就是一次体检。不用的平台可以停用（不体检、不发布、不采粉丝），会写进 `config.json` 的 `disabled`。同一个平台登多个账号、在网页里嵌扫码做不到：登录态在专用 Chrome 的 profile 里，一个平台只有一份。
+- **Gieo hạt (đăng bài)**: Đọc project đăng bài của một tập trên NAS (video hoàn chỉnh, ảnh bìa, caption từng nền tảng, lịch đăng), điền theo từng đợt lên trang đăng của từng nền tảng trong Chrome chuyên dụng.
+  - X, YouTube, Instagram, website riêng: đọc lại thấy caption và lịch đăng khớp thì tự động gửi, chỉ bấm một lần.
+  - Bilibili, Douyin, Xiaohongshu, Video Channels (bản VN đã tắt trong config mặc định): **điền xong thì dừng**, chờ bạn tự bấm "Đăng / Đăng theo lịch", daemon nhắc mỗi 20 phút.
+  - Chống trùng: nền tảng nào trong kho đã xong thì không chạy lại; danh sách đặt lịch của X, YouTube Studio, trang chủ Instagram, trang quản trị website đã có tên trùng thì không tải lên nữa.
+- **Lớn lên (lượt xem và follower)**: Mỗi sáng thu thập một lần lượt xem và tương tác của từng tập trên từng nền tảng, số follower từng nền tảng; tập mới trong ba ngày đầu thu thập mỗi 6 giờ một lần. "Tác phẩm của tài khoản" có thể xem riêng các tác phẩm hiện có trên Bilibili, Douyin, Xiaohongshu (bản VN đã tắt trong config mặc định) mà không cần đăng ký project đăng bài. Bấm "Thu thập lượt xem tài khoản" hoặc chạy `node src/hub.mjs metrics-accounts`; chế độ direct sẽ tự khởi động Chrome chuyên dụng, lần đầu cần đăng nhập trước. Có thể đặt `"accountTrafficAuto": true` trong `config.json` để thu thập cùng báo cáo lượt xem hàng ngày. Khi lỗi thì giữ lại dữ liệu thành công lần trước.
+  - Tài khoản phụ Bilibili có thể cấu hình trong `bilibiliAccounts` (ví dụ `[{ "id": "second", "name": "副号" }]`). Tài khoản phụ cần chế độ `direct` và dùng cổng debug riêng cùng thư mục đăng nhập Chrome riêng (mặc định phân bổ theo ID, cũng có thể đặt rõ `chromePort`, `chromeProfile`). Có thể điền `uid` để tránh đăng nhập nhầm tài khoản; sau lần thu thập thành công đầu tiên cũng sẽ kiểm tra quyền sở hữu lịch sử. Tài khoản phụ không tham gia đăng bài.
+- **Thu hoạch (chuyển đổi, tùy chọn)**: Sau khi nối website riêng, xem lượt đăng ký, hội viên, đơn hàng, doanh thu đến từ kênh nào, tập nào.
+- **Lịch**: Từ tuần trước tới hai tuần tới, tập nào đã đăng, đã đặt lịch, đang chờ bạn bấm, đang lên kế hoạch — nhìn một cái là rõ.
+- **Kho thóc (lưu trữ)**: Ảnh bìa, bản chụp caption, link từng nền tảng, nhật ký quá trình của mỗi tập.
+- **Tổng kết (phân tích dữ liệu)**: Mỗi tập sau khi đăng 1/3/7 ngày sẽ tự ra thẻ tổng kết: tỷ trọng từng nền tảng, tỷ lệ tương tác, so sánh cùng tuổi với tập trước (ngày thứ N so với ngày thứ N), số follower tăng trong kỳ, lượt đăng ký mang lại; thứ Hai hàng tuần ra báo cáo tuần. Trang tập đơn trên web có cùng một bảng tổng kết, trang chuyển đổi có phễu chuyển đổi từng tập (lượt xem → đăng ký → hội viên → doanh thu).
+- **Thông báo Feishu (bản VN: Telegram)**: Bắt đầu chạy, từng nền tảng đã xong, lỗi, chờ bạn bấm đăng, lịch đăng bị nền tảng đổi, báo cáo ngày, tổng kết và báo cáo tuần — đều là thẻ có màu. Webhook và công tắc "đăng nhập bằng mã xác minh Feishu" có thể sửa, kiểm tra trong trang web "Hệ thống → Tích hợp", lưu là có hiệu lực ngay.
+- **Quản lý nền tảng**: Trang web "Hệ thống → Nền tảng" liệt kê trạng thái đăng nhập của từng nền tảng (kết quả kiểm tra), mất đăng nhập thì bấm "Đi đăng nhập" chỉ mở trang quản trị của nhà đó, trên máy Mac đang chạy Maitian dùng Chrome chuyên dụng quét mã; "Kiểm tra tất cả" chính là một lần kiểm tra sức khỏe. Nền tảng không dùng có thể tắt (không kiểm tra, không đăng, không thu follower), sẽ ghi vào `disabled` trong `config.json`. Cùng một nền tảng đăng nhập nhiều tài khoản, quét mã nhúng trong trang web thì không làm được: trạng thái đăng nhập nằm trong profile của Chrome chuyên dụng, một nền tảng chỉ có một bản.
 
-## 各平台的坑（实战总结）
+## Các lỗi hay gặp theo nền tảng (tổng kết thực chiến)
 
-- **国内四家由你自己点最终发布**。自动化只负责填写和核对，最后一下人点，降低风控风险。
-- **小红书只走最保守的路**：只读页面上已经渲染的内容、像人一样滚动和点击，不在页面里直接调它的接口，低频。
-- **同一条视频每个平台只上传一次**，反复重传最容易触发风控；中控的防重就是为这个。
-- **视频号的定时可能被改**：表单回读是对的，提交后平台记成别的时间（遇到过 +2 小时）。`sync` 会拿平台记录的定时和计划比对，不一致发 ⚠️ 卡片。
-- **YouTube 上传对话框被关掉**时，视频可能已经排好定时；中控会先查 Studio 列表再下结论。
-- **成片必须 faststart**（moov 在文件头），否则小红书报「无视频流信息」、抖音不出表单；校验会拦。
-- **专用 Chrome 卡死**：用 `curl 127.0.0.1:9333/json/close/<id>` 关掉卡住的标签页，不会触发「离开此网站」确认。
+- **Bốn nền tảng Trung Quốc do bạn tự bấm đăng cuối cùng** (bản VN đã tắt trong config mặc định). Tự động hóa chỉ lo điền và đối chiếu, cú bấm cuối cùng do người bấm, để giảm rủi ro bị kiểm soát.
+- **Xiaohongshu chỉ đi con đường thận trọng nhất** (bản VN đã tắt trong config mặc định): chỉ đọc nội dung đã render trên trang, cuộn và bấm như người thật, không gọi trực tiếp API của nó trong trang, tần suất thấp.
+- **Cùng một video mỗi nền tảng chỉ tải lên một lần**, tải lại nhiều lần dễ bị kiểm soát nhất; cơ chế chống trùng của trung tâm điều khiển sinh ra là vì việc này.
+- **Lịch đăng của Video Channels có thể bị đổi** (bản VN đã tắt trong config mặc định): đọc lại form thì đúng, sau khi gửi nền tảng lại ghi thành giờ khác (đã gặp trường hợp +2 giờ). `sync` sẽ lấy giờ nền tảng đã ghi so với kế hoạch, không khớp thì gửi thẻ ⚠️.
+- **Khi hộp thoại tải lên của YouTube bị đóng**, video có thể đã được xếp lịch; trung tâm điều khiển sẽ kiểm tra danh sách Studio trước rồi mới kết luận.
+- **Video hoàn chỉnh phải faststart** (moov nằm ở đầu file), nếu không Xiaohongshu báo "không có thông tin luồng video", Douyin không hiện form; bước kiểm tra sẽ chặn lại.
+- **Chrome chuyên dụng bị treo**: dùng `curl 127.0.0.1:9333/json/close/<id>` để đóng tab bị kẹt, sẽ không kích hoạt xác nhận "Rời khỏi trang web này".
 
 <details>
-<summary><b>架构</b></summary>
+<summary><b>Kiến trúc</b></summary>
 
 ```
             ┌────────────── Mac（常开）──────────────┐
@@ -148,13 +153,13 @@ publish.json ─▶│     │  ▲                 ▲                       �
             └───────────────────────────────────────────────┘
 ```
 
-- 平台填写逻辑在 [麦田发布助手](https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj)（Chrome 插件）里。插件从应用商店装进麦田的专用 Chrome 后由 Chrome 自动更新，麦田直接加载专用 Chrome 里这份插件的发布引擎（`src/plugin.mjs`），平台改版时插件更新一次，所有人自动生效。`src/chrome-shim.mjs` 在 Node 里模拟插件需要的 `chrome.tabs` / `chrome.debugger`。
-- 发布工程 `publish.json` 由 `src/make-publish.mjs` 从一份 Markdown 发布素材生成，`src/validate.mjs` 校验（字数、禁词、封面比例、成片 faststart 等），字段规则跟着插件走。
+- Logic điền nền tảng nằm trong [Trợ lý đăng bài Maitian](https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj) (plugin Chrome). Sau khi plugin được cài từ cửa hàng ứng dụng vào Chrome chuyên dụng của Maitian, Chrome sẽ tự cập nhật, Maitian tải trực tiếp engine đăng bài của bản plugin này trong Chrome chuyên dụng (`src/plugin.mjs`), khi nền tảng đổi giao diện chỉ cần plugin cập nhật một lần, mọi người tự có hiệu lực. `src/chrome-shim.mjs` mô phỏng trong Node các API `chrome.tabs` / `chrome.debugger` mà plugin cần.
+- Project đăng bài `publish.json` do `src/make-publish.mjs` tạo từ một file Markdown tài liệu đăng bài, `src/validate.mjs` kiểm tra (số chữ, từ cấm, tỷ lệ ảnh bìa, video hoàn chỉnh faststart, v.v.), quy tắc trường đi theo plugin.
 
 </details>
 
 <details>
-<summary><b>命令</b></summary>
+<summary><b>Lệnh</b></summary>
 
 ```bash
 node src/hub.mjs login [--only bilibili,channels]   # 打开专用 Chrome 登录页（不带 --only = 全开；网页「系统 → 平台」按平台打开）
@@ -178,22 +183,22 @@ node src/hub.mjs daemon                     # 常驻（install-launchd.sh 装的
 </details>
 
 <details>
-<summary><b>配置要点（config.json）</b></summary>
+<summary><b>Điểm chính trong cấu hình (config.json)</b></summary>
 
-| 项 | 说明 |
+| Mục | Giải thích |
 |---|---|
-| `plugin` | `store`（默认）：用专用 Chrome 里从应用商店装的麦田发布助手 |
-| `rootPath` / `nasUrl` | 发布工程根目录；NAS 掉线或被挂到「…-1」时守护进程会自己卸掉重挂 |
-| `batches` | 上传批次。一次传太多平台会互相抢带宽导致超时，建议国内两两一批 |
-| `auto` / `manual` | 自动提交 / 等你点发布的平台 |
-| `keepAlive` | 容易掉登录的平台（视频号），定时刷一下保活 |
-| `disabled` | 停用的平台（如 `["instagram"]`）：不体检、不打开登录页、不发布、不采粉丝。网页「系统 → 平台」里也能开关 |
-| `bilibiliAccounts` | 可选的 B 站采集账号配置；这项配置不改变发布账号或发布流程 |
-| `site` | 自有站点，可选，见下 |
-| `board` | 飞书多维表格看板，可选 |
-| `web.key` | 网页口令，所有页面和接口没有口令一律 401 |
+| `plugin` | `store` (mặc định): dùng Trợ lý đăng bài Maitian đã cài từ cửa hàng ứng dụng trong Chrome chuyên dụng |
+| `rootPath` / `nasUrl` | Thư mục gốc của project đăng bài; khi NAS mất kết nối hoặc bị mount thành "…-1", daemon sẽ tự gỡ rồi mount lại |
+| `batches` | Đợt tải lên. Tải quá nhiều nền tảng cùng một lúc sẽ tranh băng thông gây timeout, nên tải các nền tảng Trung Quốc hai nền tảng một đợt |
+| `auto` / `manual` | Nền tảng tự động gửi / nền tảng chờ bạn bấm đăng |
+| `keepAlive` | Nền tảng dễ mất đăng nhập (Video Channels), quét định kỳ để giữ đăng nhập |
+| `disabled` | Nền tảng đã tắt (ví dụ `["instagram"]`): không kiểm tra, không mở trang đăng nhập, không đăng, không thu follower. Trong trang web "Hệ thống → Nền tảng" cũng bật/tắt được |
+| `bilibiliAccounts` | Cấu hình tài khoản thu thập Bilibili tùy chọn; mục này không thay đổi tài khoản đăng bài hay quy trình đăng bài |
+| `site` | Website riêng, tùy chọn, xem dưới |
+| `board` | Bảng dữ liệu Feishu, tùy chọn |
+| `web.key` | Mật khẩu trang web, mọi trang và API không có mật khẩu đều trả 401 |
 
-多账号采集配置示例（可选）：
+Ví dụ cấu hình thu thập nhiều tài khoản (tùy chọn):
 
 ```json
 "bilibiliAccounts": [
@@ -202,14 +207,14 @@ node src/hub.mjs daemon                     # 常驻（install-launchd.sh 装的
 ]
 ```
 
-`default` 始终继承现有的 `chromePort` 和 `chromeProfile`；未填写时仍使用默认账号。副号默认使用独立端口和登录目录，也可用 `chromePort`、`chromeProfile` 单独指定，不能与其他账号重复。用户 ID（UID）用字符串填写。将 `bilibili` 放进 `disabled` 会停用整个 B 站；仅停用副号则把该账号的 `enabled` 设为 `false`。这里仅定义配置，实际按账号采集需要对应的采集功能。
+`default` luôn kế thừa `chromePort` và `chromeProfile` hiện có; khi chưa điền vẫn dùng tài khoản mặc định. Tài khoản phụ mặc định dùng cổng và thư mục đăng nhập riêng, cũng có thể chỉ định riêng bằng `chromePort`, `chromeProfile`, không được trùng với tài khoản khác. ID người dùng (UID) điền bằng chuỗi. Đưa `bilibili` vào `disabled` sẽ tắt toàn bộ Bilibili; chỉ tắt tài khoản phụ thì đặt `enabled` của tài khoản đó thành `false`. Đây chỉ là định nghĩa cấu hình, việc thu thập thực tế theo tài khoản cần chức năng thu thập tương ứng.
 
 </details>
 
 <details>
-<summary><b>接入小鹅通销售看板（可选）</b></summary>
+<summary><b>Nối bảng bán hàng Xiaoe (tùy chọn)</b></summary>
 
-在本地 `config.json` 中配置店铺，然后重启麦田。将 `shopName` 填为后台显示的完整店铺名。
+Trong `config.json` cục bộ cấu hình cửa hàng, rồi khởi động lại Maitian. Điền `shopName` bằng tên cửa hàng đầy đủ hiển thị trong trang quản trị.
 
 ```json
 {
@@ -224,71 +229,71 @@ node src/hub.mjs daemon                     # 常驻（install-launchd.sh 装的
 }
 ```
 
-运行 `node src/hub.mjs login --only zsz`，在麦田专用 Chrome 中登录并进入店铺。运行 `node src/hub.mjs board` 首次同步，随后可在大屏和「销售」查看当天、近 7 天、近 30 天的支付、退款、订单及最近 10 笔订单。守护进程每 10 分钟更新一次，按北京时间每日补齐最近 30 个完整自然日。订单仅保存编号、商品、金额、状态和下单时间。销售模式下，小鹅通不参与课程发布。
+Chạy `node src/hub.mjs login --only zsz`, đăng nhập trong Chrome chuyên dụng của Maitian rồi vào cửa hàng. Chạy `node src/hub.mjs board` để đồng bộ lần đầu, sau đó có thể xem trong dashboard lớn và mục "Bán hàng" số tiền đã thanh toán, hoàn tiền, đơn hàng trong ngày, 7 ngày gần nhất, 30 ngày gần nhất và 10 đơn gần nhất. Daemon cập nhật mỗi 10 phút, bổ sung mỗi ngày theo giờ Bắc Kinh (bản VN: giờ Việt Nam +07:00) đủ 30 ngày tự nhiên đầy đủ gần nhất. Đơn hàng chỉ lưu số đơn, sản phẩm, số tiền, trạng thái và thời gian đặt. Ở chế độ bán hàng, Xiaoe không tham gia đăng khóa học.
 
-已结束日期的退款来自每日统计。需要当天退款时，可在 `site.refundQuery` 中填写当前店铺后台「退款趋势图」查询的 JSON 请求体（只需请求体，无需请求头或 Cookie）。同步时会自动替换日期，按「退款金额」字段取值。缺少当天报表或数据时，退款和支付净额显示为「–」。每个销售数据库绑定一家店铺，换店时请使用单独的 `MAITIAN_DB` 数据库路径。
-
-</details>
-
-<details>
-<summary><b>接入你自己的站点（可选，二次开发）</b></summary>
-
-不配 `config.site` 就整块关掉，网页上不显示站点卡片，「转化」页只说明怎么接。要看转化：
-
-1. 发布 skill 会在 B站、YouTube、X 的链接上带 `utm_campaign=<主题>-<序号>`；你的站点记下访客第一次带来的这个参数，注册和下单时一起存。
-2. 站点提供两个只读接口给麦田（用专用 Chrome 里的管理员登录态去调），字段见 [`src/site.mjs`](src/site.mjs) 顶部注释。
-3. 在 `config.site` 里填站点地址和接口路径。也可以直接在网页「系统 → 集成」里编辑、点「测试连接」，保存即生效（不用重启守护进程）。
-
-作者用自己的课程站做了示例；你的站结构不同，改 `src/site.mjs` 和转化页即可。
+Hoàn tiền của ngày đã kết thúc lấy từ thống kê hàng ngày. Cần hoàn tiền trong ngày thì có thể điền trong `site.refundQuery` phần body của request JSON mà trang quản trị "biểu đồ xu hướng hoàn tiền" của cửa hàng hiện tại đang truy vấn (chỉ cần body của request, không cần header hay Cookie). Khi đồng bộ sẽ tự thay ngày, lấy theo trường "số tiền hoàn". Khi thiếu báo cáo trong ngày hoặc thiếu dữ liệu, hoàn tiền và số tiền thanh toán ròng hiển thị là "–". Mỗi database bán hàng gắn với một cửa hàng, khi đổi cửa hàng hãy dùng đường dẫn database `MAITIAN_DB` riêng.
 
 </details>
 
 <details>
-<summary><b>远程访问（可选）</b></summary>
+<summary><b>Nối website của chính bạn (tùy chọn, phát triển thêm)</b></summary>
 
-`scripts/install-launchd.sh --tunnel` 会装一个 cloudflared 隧道，地址推到飞书。
+Không cấu hình `config.site` thì tắt toàn bộ mục này, trên trang web không hiển thị thẻ website, trang "Chuyển đổi" chỉ giải thích cách nối. Muốn xem chuyển đổi:
 
-- **固定域名（推荐）**：域名交给 Cloudflare 后，跑 `cloudflared tunnel login`、`cloudflared tunnel create maitian`、`cloudflared tunnel route dns maitian maitian.你的域名`，在 `config.json` 里加 `"tunnel": { "name": "maitian", "hostname": "maitian.你的域名" }`。地址永远不变，建议再在 Cloudflare Zero Trust 里给它加一层邮箱验证码登录（Access → Self-hosted 应用），然后在 `config.json` 的 `web.access` 填团队域名和应用的 AUD Tag：麦田会验证 Access 签发的登录凭证，手机上输邮箱收验证码就能进，不用再带 `?key=`。
-- **飞书验证码登录（推荐，零配置）**：`config.json` 的 `web` 里加 `"login": "feishu"`。远程打开麦田会先到登录页，点「发送验证码」，6 位码推到飞书群，输入后这台设备记住 30 天；验证码 5 分钟有效、只能用一次、错 5 次作废，60 秒内只能发一次。`?key=` 口令仍可用作备用。飞书 webhook 和这个开关也能在网页「系统 → 集成」里编辑、点「测试发送」，保存即生效。
-- **快速隧道（默认）**：不配 `tunnel` 时用 `https://xxx.trycloudflare.com`，不用账号，但每次重启地址都会变。
+1. Skill đăng bài sẽ gắn `utm_campaign=<chủ đề>-<số thứ tự>` lên link của Bilibili, YouTube, X; website của bạn ghi lại tham số này từ lần truy cập đầu tiên của khách, khi đăng ký và đặt hàng thì lưu cùng.
+2. Website cung cấp hai API chỉ đọc cho Maitian (dùng trạng thái đăng nhập quản trị trong Chrome chuyên dụng để gọi), các trường xem chú thích ở đầu [`src/site.mjs`](src/site.mjs).
+3. Trong `config.site` điền địa chỉ website và đường dẫn API. Cũng có thể sửa trực tiếp trong trang web "Hệ thống → Tích hợp", bấm "Kiểm tra kết nối", lưu là có hiệu lực (không cần khởi động lại daemon).
+
+Tác giả dùng website khóa học của mình làm ví dụ; cấu trúc website của bạn khác thì sửa `src/site.mjs` và trang chuyển đổi là được.
 
 </details>
 
-## 手机小组件（可选）
+<details>
+<summary><b>Truy cập từ xa (tùy chọn)</b></summary>
 
-iPhone 桌面 / 锁屏常驻显示全平台粉丝、今日涨粉、最新一期播放、站点近 7 天注册和收入，点一下打开麦田。
+`scripts/install-launchd.sh --tunnel` sẽ cài một tunnel cloudflared, địa chỉ đẩy lên Feishu (bản VN: Telegram).
 
-1. `config.json` 的 `web` 里加 `"widgetToken": "<一串随机字符>"`（只读口令，只能读 `/api/widget` 的汇总数字）；想在小组件上显示头像和署名，再加 `"avatar": "data/avatar.jpg"`、`"owner": "你的名字"`（中号、大号还会显示最新一期封面）
-2. 手机上登录麦田后打开 `/widget`，按页面提示装 [Scriptable](https://apps.apple.com/app/scriptable/id1405459188)、复制脚本（地址和口令已填好）。复制的是一个加载器：每次刷新从麦田的 `/api/widget/code` 拉最新的 `scripts/widget/maitian-widget.js` 来运行，以后改样式手机上自动生效，拉不到就用上次存下的那份
-3. 桌面添加 Scriptable 小组件（小 / 中 / 大），锁屏也可以加（长条 / 圆形 / 单行），Script 选它
+- **Tên miền cố định (khuyên dùng)**: Sau khi giao tên miền cho Cloudflare, chạy `cloudflared tunnel login`, `cloudflared tunnel create maitian`, `cloudflared tunnel route dns maitian maitian.tên-miền-của-bạn`, thêm `"tunnel": { "name": "maitian", "hostname": "maitian.tên-miền-của-bạn" }` trong `config.json`. Địa chỉ không bao giờ đổi, nên thêm một lớp đăng nhập bằng mã xác minh email trong Cloudflare Zero Trust (Access → ứng dụng Self-hosted), rồi điền tên miền nhóm và AUD Tag của ứng dụng trong `web.access` của `config.json`: Maitian sẽ xác minh chứng chỉ đăng nhập do Access cấp, trên điện thoại nhập email nhận mã xác minh là vào được, không cần mang theo `?key=` nữa.
+- **Đăng nhập bằng mã xác minh Feishu (khuyên dùng, không cần cấu hình)** (bản VN: Telegram thay Feishu, giá trị config vẫn là `"login": "feishu"`): Thêm `"login": "feishu"` trong `web` của `config.json`. Mở Maitian từ xa sẽ tới trang đăng nhập trước, bấm "Gửi mã xác minh", mã 6 số đẩy lên nhóm Feishu, nhập xong thiết bị này nhớ 30 ngày; mã xác minh có hiệu lực 5 phút, chỉ dùng được một lần, sai 5 lần thì hủy, trong 60 giây chỉ gửi được một lần. Khẩu lệnh `?key=` vẫn dùng được làm dự phòng. Webhook Feishu và công tắc này cũng có thể sửa, bấm "Kiểm tra gửi" trong trang web "Hệ thống → Tích hợp", lưu là có hiệu lực.
+- **Tunnel nhanh (mặc định)**: Không cấu hình `tunnel` thì dùng `https://xxx.trycloudflare.com`, không cần tài khoản, nhưng mỗi lần khởi động lại địa chỉ sẽ đổi.
 
-另外，Safari 里「分享 → 添加到主屏幕」可以把麦田当 App 用（全屏、带麦苗图标）。
+</details>
 
-## 数据和隐私
+## Tiện ích trên điện thoại (tùy chọn)
 
-- `config.json`、`data/`（数据库、日志）、`chrome-profile/`（各平台登录态）都不进 git。
-- 麦田只读你自己账号的创作者后台数据，不做互动自动化、不碰别人的账号。
-- 安装向导结尾、出错通知（每天最多一次）和没接站点时的「转化」页里，有一个作者知识站和交流群的链接，带 utm 参数，只是让知识站知道访客从麦田来；麦田本身不上报任何数据。不想看到就在 `config.json` 里加 `"learnLinks": false`。
+Hiển thị thường trực trên màn hình chính / màn hình khóa iPhone: follower toàn nền tảng, follower tăng hôm nay, lượt xem tập mới nhất, lượt đăng ký và doanh thu 7 ngày gần nhất của website, chạm một cái là mở Maitian.
 
-## 作者
+1. Trong `web` của `config.json` thêm `"widgetToken": "<một chuỗi ký tự ngẫu nhiên>"` (mật khẩu chỉ đọc, chỉ đọc được các con số tổng hợp ở `/api/widget`); muốn hiển thị avatar và tên ký trên tiện ích thì thêm `"avatar": "data/avatar.jpg"`, `"owner": "Tên của bạn"` (cỡ trung, cỡ lớn còn hiển thị ảnh bìa tập mới nhất)
+2. Đăng nhập Maitian trên điện thoại rồi mở `/widget`, làm theo hướng dẫn trên trang để cài [Scriptable](https://apps.apple.com/app/scriptable/id1405459188), copy script (địa chỉ và mật khẩu đã điền sẵn). Thứ copy được là một loader: mỗi lần làm mới sẽ kéo `scripts/widget/maitian-widget.js` mới nhất từ `/api/widget/code` của Maitian về chạy, sau này đổi kiểu dáng thì trên điện thoại tự có hiệu lực, kéo không được thì dùng bản đã lưu lần trước
+3. Thêm tiện ích Scriptable trên màn hình chính (nhỏ / vừa / lớn), màn hình khóa cũng thêm được (dải dài / tròn / một dòng), chọn Script đó
 
-<p align="center"><a href="https://www.mdldm.club/ai-course-promotion?utm_source=github&utm_medium=readme&utm_campaign=maitian-readme"><img src="docs/readme/author.png" alt="麦当 mdldm · 0 基础 AI Agent 教学博主 · mdldm.club 知识站" /></a></p>
+Ngoài ra, trong Safari chọn "Chia sẻ → Thêm vào Màn hình chính" có thể dùng Maitian như một App (toàn màn hình, có icon mầm non).
 
-我是麦当，做 0 基础 AI Agent / AI Coding 教程。麦田是照着我自己的发布流程一点点搭起来的，一边发视频一边在改。
+## Dữ liệu và quyền riêng tư
 
-- 📚 **知识站 [mdldm.club](https://www.mdldm.club/ai-course-promotion?utm_source=github&utm_medium=readme&utm_campaign=maitian-readme)**：0 基础 AI Agent 课程 + 每周直播。麦田怎么搭、数据怎么采、怎么接自己的项目，课里讲得更细。
-- 🎬 B站 / 小红书 / 抖音 / 视频号：搜「麦当mdldm」
+- `config.json`, `data/` (database, log), `chrome-profile/` (trạng thái đăng nhập từng nền tảng) đều không đưa vào git.
+- Maitian chỉ đọc dữ liệu trang quản trị của chính tài khoản bạn, không làm tự động tương tác, không chạm vào tài khoản của người khác.
+- Ở cuối trình hướng dẫn cài đặt, trong thông báo lỗi (mỗi ngày tối đa một lần) và trang "Chuyển đổi" khi chưa nối website, có một link tới website kiến thức và nhóm trao đổi của tác giả, kèm tham số utm, chỉ để website kiến thức biết khách tới từ Maitian; bản thân Maitian không gửi lên bất kỳ dữ liệu nào. Không muốn thấy thì thêm `"learnLinks": false` trong `config.json`.
+
+## Tác giả
+
+<p align="center"><a href="https://www.mdldm.club/ai-course-promotion?utm_source=github&utm_medium=readme&utm_campaign=maitian-readme"><img src="docs/readme/author.png" alt="麦当 mdldm · Blogger dạy AI Agent / AI Coding từ con số 0 · Website kiến thức mdldm.club" /></a></p>
+
+Tôi là 麦当, làm hướng dẫn AI Agent / AI Coding từ con số 0. Maitian được dựng từng chút một theo đúng quy trình đăng bài của chính tôi, vừa đăng video vừa sửa.
+
+- 📚 **Website kiến thức [mdldm.club](https://www.mdldm.club/ai-course-promotion?utm_source=github&utm_medium=readme&utm_campaign=maitian-readme)**: Khóa học AI Agent từ con số 0 + livestream hàng tuần. Maitian dựng như thế nào, dữ liệu thu ra sao, nối với project của chính bạn như thế nào — trong khóa học nói kỹ hơn.
+- 🎬 Bilibili / Xiaohongshu / Douyin / Video Channels: tìm "麦当mdldm"
 - ▶️ [YouTube](https://www.youtube.com/channel/UCOz23ZQMefLAgDdnraGV2RQ) · 𝕏 [@czzzzzzJ_](https://x.com/czzzzzzJ_)
 
-### 交流群
+### Nhóm trao đổi
 
-想一起聊麦田、多平台运营的，微信扫码进群（1–5 群已满，现在开的是 6 群）：
+Muốn cùng trò chuyện về Maitian, vận hành đa nền tảng, quét mã WeChat để vào nhóm (nhóm 1–5 đã đầy, hiện đang mở nhóm 6):
 
-<p align="center"><img src="docs/readme/qr-group.jpg" width="260" alt="微信群：麦当 mdldm 的麦田 6 群" /></p>
+<p align="center"><img src="docs/readme/qr-group.jpg" width="260" alt="Nhóm WeChat: Nhóm Maitian 6 của 麦当 mdldm" /></p>
 
-> 微信群码 7 天有效（这张 11 月 27 日前可扫），我会定期换；扫不进去就提个 Issue 喊我一声。
+> Mã nhóm WeChat có hiệu lực 7 ngày (mã này quét được trước ngày 27 tháng 11), tôi sẽ thay định kỳ; quét không vào được thì mở một Issue gọi tôi một tiếng.
 
-觉得有用就点个 ⭐ Star，这是我继续改下去的动力；遇到问题直接提 [Issue](https://github.com/CzzzzzzJ/mdldm-maitian/issues)。
+Thấy hữu ích thì bấm ⭐ Star, đó là động lực để tôi tiếp tục sửa; gặp vấn đề thì mở thẳng [Issue](https://github.com/CzzzzzzJ/mdldm-maitian/issues).
 
 ## Star History
 
